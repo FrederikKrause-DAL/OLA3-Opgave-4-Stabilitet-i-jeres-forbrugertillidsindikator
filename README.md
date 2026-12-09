@@ -1,0 +1,1 @@
+# OLA3-Opgave-4-Stabilitet-i-jeres-forbrugertillidsindikator
